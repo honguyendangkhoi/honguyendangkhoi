@@ -1,19 +1,20 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=Linux+%7C+Networking+%7C+Cloud;Learning+AWS+and+Automation;Cloud+Engineer+in+Progress" />
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=Linux+%7C+Networking+%7C+Cloud;Learning+Docker+%26+Kubernetes;Exploring+DevOps+%26+Automation" />
 </p>
 
 # Hi, I'm Khôi 👋
 
-Final-year Telecommunications Engineering student interested in Linux, Networking and Cloud Computing.
+Recent Telecommunications Engineering graduate interested in Linux, Networking, Cloud Computing, and DevOps.
 
 ## About Me
 
-- 🎓 Final-year Telecommunications Engineering student
+- 🎓 Telecommunications Engineering Graduate
 - 📜 CCNA Certified
-- 🐧 Learning Linux system administration and networking
-- ☁️ Exploring AWS Cloud and automation
-- 🐍 Building projects with Python and Bash
-- 🎯 Goal: Cloud Engineer
+- 🐧 Interested in Linux System Administration and Networking
+- ☁️ Exploring AWS Cloud and Infrastructure
+- 🐍 Familiar with Python and Bash scripting
+- ⚙️ Currently learning Docker, Kubernetes, CI/CD, and Terraform
+- 🎯 Aspiring DevOps / Cloud Engineer
 
 ## Tech Stack
 
@@ -21,25 +22,14 @@ Final-year Telecommunications Engineering student interested in Linux, Networkin
   <img src="https://skillicons.dev/icons?i=linux,python,bash,git,docker,aws,vscode" />
 </p>
 
-## Featured Projects
-
-### Python-Projects-From-scratch
-Collection of small Python projects for learning fundamentals, Git workflow, and basic problem-solving.
-
-### Bash-script
-Linux-focused Bash scripts for automation and practicing CLI skills, loops, conditions, and system tasks.
-
-### Spamshield-Capy
-Graduation capstone project building a Serverless Secure Email Gateway via Chrome Extension and AWS Microservices (API Gateway, Lambda, DynamoDB). It implements a Hybrid AI Engine utilizing AWS SageMaker (ViBERTa) and Groq API (Llama-3.1) for real-time HAM, SPAM, and SCAM classification.
-
 ## Currently Learning
 
-- AWS Cloud & Microsoft Azure (AZ-104)
-- Docker
-- Terraform
-- Linux Administration
-- Network Fundamentals
-
+- Docker & Docker Compose
+- Kubernetes & Container Orchestration
+- CI/CD Pipelines (GitHub Actions)
+- Terraform & Infrastructure as Code
+- AWS Cloud Services
+- Linux Administration & Automation
 
 ## Contact
 
