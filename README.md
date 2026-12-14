@@ -40,9 +40,6 @@ Graduation capstone project building a Serverless Secure Email Gateway via Chrom
 - Linux Administration
 - Network Fundamentals
 
-## GitHub Activity
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=honguyendangkhoi&theme=github-dark)
 
 ## Contact
 
